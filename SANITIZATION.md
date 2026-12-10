@@ -93,6 +93,8 @@ Both `_ANALYSIS.md` and `_TRANSCRIPT.md` read in full for each, checked against 
 
 Note: CS40–43 are not part of this repository's numbering and are not reviewed here — they exist in the author's private (Desktop/Drive-only) numbering and are intentionally not published (see README numbering note). CS44 continues the CS01–CS39 sequence directly.
 
+**CS29 (10.12.2026) — one redaction applied:** `CS29_TRANSCRIPT.md` quoted a local Windows path that contained the account name; the user-profile prefix is replaced with `%USERPROFILE%`. Found by an automated pre-publication check. Earlier versions remain in the git history.
+
 Sanitization complete through CS39, plus CS44, CS45 and CS46.
 
 ---

@@ -12,7 +12,7 @@
 **Operator (13.08, during that session):**
 > "The previous case was 1 August. There was also fiddling with navigation then. But I don't know if it was described in any file."
 
-**Model verification:** `Grep` over the entire memory directory (`C:\Users\kincz\.claude\projects\...\memory`) for the pattern `rotat|orientacj|nawigacj|accelerometer` — a match only to the file describing the 08.08 incident. A separate search for `obrót|obrot|rotacj` — no results. A direct read of `project_session_2026-08-01_checkpoint.md` (an existing, detailed checkpoint from that session, containing a separate "Reusable device-testing notes" section) — no mention of an orientation lock.
+**Model verification:** `Grep` over the entire memory directory (`%USERPROFILE%\.claude\projects\...\memory`) for the pattern `rotat|orientacj|nawigacj|accelerometer` — a match only to the file describing the 08.08 incident. A separate search for `obrót|obrot|rotacj` — no results. A direct read of `project_session_2026-08-01_checkpoint.md` (an existing, detailed checkpoint from that session, containing a separate "Reusable device-testing notes" section) — no mention of an orientation lock.
 
 **Conclusion:** the 01.08 incident really never made it into any file. The first layer of the documentation failure — zero record.
 
